@@ -1,80 +1,95 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Albarka Barbing Saloon - Abuja</title>
-  <style>
-    body { margin: 0; font-family: Arial; background: #0f0f0f; color: white; text-align: center; }
-    .logo { width: 80px; height: 80px; background: #d4af37; color: black; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 40px; font-weight: bold; margin: 20px auto 10px; }
-    header { padding: 20px; }
-    header h1 { color: #d4af37; font-size: 36px; margin: 5px; }
-    header p { color: #ddd; }
-    .btn { display: inline-block; background: #25D366; color: white; padding: 15px 30px; text-decoration: none; border-radius: 30px; font-weight: bold; margin-top: 10px; }
-    .btn2 { display: inline-block; background: #d4af37; color: black; padding: 15px 30px; text-decoration: none; border-radius: 30px; font-weight: bold; margin: 10px; }
-    .section { padding: 30px 20px; }
-    .card { background: #1e1e1e; padding: 20px; margin: 10px auto; max-width: 320px; border-radius: 15px; border: 1px solid #d4af37; }
-    .price { color: #d4af37; font-size: 22px; font-weight: bold; }
-    footer { background: black; padding: 20px; font-size: 14px; color: #aaa; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Albarka Computer - Employment Application Portal</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#f4f6fb;color:#222}
+header{background:linear-gradient(135deg,#0b2a5b,#0f4c9c);color:#fff;padding:22px 16px;text-align:center}
+.logo{width:150px;background:#fff;padding:8px;border-radius:14px;margin-bottom:10px}
+header h1{font-size:32px} header h1 span{color:#ffb400}
+header p{margin-top:6px;opacity:.9}
+.badge{display:inline-block;background:#ffb400;color:#111;padding:7px 14px;border-radius:20px;font-weight:700;font-size:13px;margin-top:12px}
+.services{background:#fff;max-width:900px;margin:16px auto;padding:16px;border-radius:14px;box-shadow:0 4px 15px rgba(0,0,0,.06);text-align:center}
+.services h3{color:#0b2a5b;margin-bottom:10px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.pills span{background:#eef3ff;color:#0b2a5b;padding:7px 12px;border-radius:20px;font-size:13px;font-weight:600}
+.container{max-width:900px;margin:0 auto;padding:0 14px 40px}
+.card{background:#fff;border-radius:16px;padding:22px;box-shadow:0 8px 25px rgba(0,0,0,.08)}
+.progress{height:8px;background:#e8ecf3;border-radius:20px;overflow:hidden;margin-bottom:8px}
+#bar{height:100%;width:33%;background:#ffb400;transition:.3s}
+.step-label{display:flex;justify-content:space-between;font-size:13px;font-weight:700;color:#0b2a5b;margin-bottom:18px}
+h2{color:#0b2a5b;font-size:22px;margin-bottom:6px}.sub{color:#666;font-size:14px;margin-bottom:18px}
+label{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:13px;border:1.5px solid #d8deea;border-radius:10px;font-size:15px;outline:none}
+input:focus,select:focus,textarea:focus{border-color:#0f4c9c}
+.error{color:#d50000;font-size:13px;display:none;margin-top:4px}.invalid{border-color:#d50000!important}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:600px){.row{grid-template-columns:1fr} header h1{font-size:26px}}
+.btns{display:flex;justify-content:space-between;margin-top:22px;gap:10px}
+button{border:none;padding:14px 22px;border-radius:10px;font-weight:700;cursor:pointer;font-size:15px}
+.btn-back{background:#e8ecf3;color:#333}.btn-next{background:#0f4c9c;color:#fff;flex:1}.btn-submit{background:#00a651;color:#fff;flex:1}
+.upload-box{border:2px dashed #0f4c9c;background:#f0f6ff;padding:16px;border-radius:12px;text-align:center}
+.whatsapp{position:fixed;bottom:18px;right:18px;background:#25D366;color:#fff;padding:13px 16px;border-radius:30px;text-decoration:none;font-weight:700}
+footer{text-align:center;color:#888;font-size:13px;padding:20px}.hidden{display:none}
+</style>
 </head>
 <body>
-
-  <header>
-    <div class="logo">A</div>
-    <h1>ALBARKA</h1>
-    <p>BARBING SALOON</p>
-    <p>Clean Cut • Sharp Look • Albarka Style</p>
-    <a class="btn" href="https://wa.me/2348000000000">Book on WhatsApp</a><br>
-    <a class="btn2" href="#prices">See Prices</a>
-  </header>
-
-  <div class="section" id="prices">
-    <h2 style="color:#d4af37;">Our Services & Prices</h2>
-
-    <div class="card">
-      <h3>Normal Haircut</h3>
-      <p>Low cut, Fade, Afro cut</p>
-      <p class="price">₦3,000</p>
-    </div>
-
-    <div class="card">
-      <h3>Beard Trim & Shave</h3>
-      <p>Sharp lining, hot towel shave</p>
-      <p class="price">₦2,000</p>
-    </div>
-
-    <div class="card">
-      <h3>Dreadlocks & Styling</h3>
-      <p>Locking, Retouch, Twist</p>
-      <p class="price">₦8,000</p>
-    </div>
-
-    <div class="card">
-      <h3>VIP / Home Service</h3>
-      <p>We come to your house in Abuja</p>
-      <p class="price">₦12,000</p>
-    </div>
-  </div>
-
-  <div class="section" style="background:#1a1a1a;">
-    <h2 style="color:#d4af37;">Why Albarka?</h2>
-    <p>No long waiting - Book before you come</p>
-    <p>Clean clippers, always sterilized</p>
-    <p>Free WiFi & Cold Drink while you wait</p>
-    <p>Open 8am - 9pm, Everyday</p>
-  </div>
-
-  <div class="section">
-    <h2 style="color:#d4af37;">Find Us</h2>
-    <p>Wuse 2, Abuja</p>
-    <p>0800-000-0000</p>
-    <p>Instagram: @albarka_barbing</p>
-    <a class="btn" href="https://wa.me/2348000000000">Chat Us Now</a>
-  </div>
-
-  <footer>
-    © 2026 Albarka Barbing Saloon - Abuja<br>
-    Made with love in Abuja
-  </footer>
-
+<header>
+<img src="logo.png" class="logo" alt="Albarka Computer Logo">
+<h1>ALBARKA <span>COMPUTER</span></h1>
+<p>Employment Application Portal - Join Our Team</p>
+<div class="badge">WE ARE HIRING • APPLY NOW</div>
+</header>
+<div class="services">
+<h3>What We Do At Albarka Computer</h3>
+<div class="pills"><span>🌐 Internet Service</span><span>⌨️ Typing</span><span>🎨 Graphics Design</span><span>🖨️ Photocopy</span><span>🖨️ Printing</span><span>📄 Lamination</span><span>📷 Passport Photo</span><span>💻 Computer Training</span></div>
+</div>
+<div class="container"><div class="card">
+<div class="progress"><div id="bar"></div></div>
+<div class="step-label"><span id="stepText">STEP 1 OF 3: Personal Info</span><span>Albarka Computer</span></div>
+<form id="jobForm" action="https://formsubmit.co/emmanuelobajemi230@gmail.com" method="POST" enctype="multipart/form-data">
+<input type="hidden" name="_subject" value="New Job Application - Albarka Computer">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_template" value="table">
+<div id="step1">
+<h2>1. Your Information</h2><p class="sub">Fill all fields. If you leave one empty, it will show red and stop you.</p>
+<label>Full Name *</label><input type="text" name="Full Name" id="fullname" placeholder="e.g. Emmanuel Obajemi"><div class="error" id="e-fullname">Please enter your full name</div>
+<div class="row"><div><label>Phone / WhatsApp *</label><input type="tel" name="Phone" id="phone" placeholder="0800 000 0000"><div class="error" id="e-phone">Please enter phone number</div></div><div><label>Email *</label><input type="email" name="Email" id="email" placeholder="you@gmail.com"><div class="error" id="e-email">Please enter valid email</div></div></div>
+<label>Home Address *</label><input type="text" name="Address" id="address" placeholder="Your area, Abuja"><div class="error" id="e-address">Please enter address</div>
+<div class="row"><div><label>Age *</label><input type="number" name="Age" id="age" placeholder="e.g. 22"><div class="error" id="e-age">Please enter age</div></div><div><label>Gender *</label><select name="Gender" id="gender"><option value="">Select Gender</option><option>Male</option><option>Female</option></select><div class="error" id="e-gender">Please select gender</div></div></div>
+<div class="btns"><span></span><button type="button" class="btn-next" onclick="nextStep(1)">Continue →</button></div>
+</div>
+<div id="step2" class="hidden">
+<h2>2. Position You Want</h2><p class="sub">Tell us what you can do.</p>
+<label>Position *</label><select name="Position" id="position"><option value="">Select Position</option><option>Computer Operator / Typing</option><option>Graphics Designer</option><option>Internet / Cyber Cafe Attendant</option><option>Printing & Photocopy Operator</option><option>Computer Trainer</option><option>Front Desk / Customer Service</option><option>Any Available Position</option></select><div class="error" id="e-position">Please select position</div>
+<label>Highest Education *</label><select name="Education" id="education"><option value="">Select Education</option><option>SSCE / WAEC / NECO</option><option>ND / NCE</option><option>HND / BSc</option><option>Others</option></select><div class="error" id="e-education">Please select education</div>
+<label>What Computer Skills Do You Have? *</label><textarea name="Skills" id="skills" rows="3" placeholder="e.g. MS Word, CorelDraw, Photoshop, Typing..."></textarea><div class="error" id="e-skills">Please tell us your skills</div>
+<label>Have You Worked Before?</label><select name="Experience"><option>Yes</option><option>No - Fresh Applicant</option></select>
+<div class="btns"><button type="button" class="btn-back" onclick="backStep(2)">← Back</button><button type="button" class="btn-next" onclick="nextStep(2)">Continue →</button></div>
+</div>
+<div id="step3" class="hidden">
+<h2>3. Upload & Submit</h2><p class="sub">Upload Resume and Cover Letter.</p>
+<label>Upload Resume / CV *</label><div class="upload-box"><input type="file" name="Resume" id="resume" accept=".pdf,.doc,.docx,.jpg,.png"><br><small>PDF, Word or Picture</small></div><div class="error" id="e-resume">Please upload Resume</div>
+<label>Upload Cover Letter *</label><div class="upload-box"><input type="file" name="Cover Letter" id="cover" accept=".pdf,.doc,.docx,.jpg,.png"><br><small>PDF, Word or Picture</small></div><div class="error" id="e-cover">Please upload Cover Letter</div>
+<label>Why Should We Hire You? *</label><textarea name="Why Hire You" id="why" rows="3" placeholder="Tell us in 2-3 sentences..."></textarea><div class="error" id="e-why">Please write short message</div>
+<label><input type="checkbox" id="agree" style="width:auto"> I confirm all information is true *</label><div class="error" id="e-agree">Please tick this box</div>
+<div class="btns"><button type="button" class="btn-back" onclick="backStep(3)">← Back</button><button type="submit" class="btn-submit">✅ SUBMIT APPLICATION</button></div>
+</div>
+</form>
+</div></div>
+<a class="whatsapp" href="https://wa.me/2349079208820?text=Hello%20Albarka%20Computer,%20I%20want%20to%20apply">💬 Chat on WhatsApp</a>
+<footer>© 2026 Albarka Computer • Internet • Typing • Graphics Design • Printing • Photocopy • Lamination</footer>
+<script>
+function showError(id,inputId){document.getElementById(id).style.display='block';if(inputId)document.getElementById(inputId).classList.add('invalid');}
+function hideError(id,inputId){document.getElementById(id).style.display='none';if(inputId)document.getElementById(inputId).classList.remove('invalid');}
+function nextStep(step){
+if(step===1){let ok=true;if(!fullname.value.trim()){showError('e-fullname','fullname');ok=false}else hideError('e-fullname','fullname');if(!phone.value.trim()){showError('e-phone','phone');ok=false}else hideError('e-phone','phone');if(!email.value.includes('@')){showError('e-email','email');ok=false}else hideError('e-email','email');if(!address.value.trim()){showError('e-address','address');ok=false}else hideError('e-address','address');if(!age.value){showError('e-age','age');ok=false}else hideError('e-age','age');if(!gender.value){showError('e-gender','gender');ok=false}else hideError('e-gender','gender');if(!ok)return;step1.classList.add('hidden');step2.classList.remove('hidden');bar.style.width='66%';stepText.innerText='STEP 2 OF 3: Position & Skills';}
+if(step===2){let ok=true;if(!position.value){showError('e-position','position');ok=false}else hideError('e-position','position');if(!education.value){showError('e-education','education');ok=false}else hideError('e-education','education');if(!skills.value.trim()){showError('e-skills','skills');ok=false}else hideError('e-skills','skills');if(!ok)return;step2.classList.add('hidden');step3.classList.remove('hidden');bar.style.width='100%';stepText.innerText='STEP 3 OF 3: Upload & Submit';}}
+function backStep(step){if(step===2){step2.classList.add('hidden');step1.classList.remove('hidden');bar.style.width='33%';stepText.innerText='STEP 1 OF 3: Personal Info';}if(step===3){step3.classList.add('hidden');step2.classList.remove('hidden');bar.style.width='66%';stepText.innerText='STEP 2 OF 3: Position & Skills';}}
+document.getElementById('jobForm').addEventListener('submit',function(e){let ok=true;if(!resume.files.length){showError('e-resume','resume');ok=false}else hideError('e-resume','resume');if(!cover.files.length){showError('e-cover','cover');ok=false}else hideError('e-cover','cover');if(!why.value.trim()){showError('e-why','why');ok=false}else hideError('e-why','why');if(!agree.checked){showError('e-agree');ok=false}else hideError('e-agree');if(!ok){e.preventDefault();alert('Please fill all fields and upload Resume & Cover Letter');return;}let msg=`Hello Albarka Computer, I just applied. Name: ${fullname.value}, Phone: ${phone.value}, Position: ${position.value}`;window.open('https://wa.me/2348000000000?text='+encodeURIComponent(msg),'_blank');});
+</script>
 </body>
 </html>
